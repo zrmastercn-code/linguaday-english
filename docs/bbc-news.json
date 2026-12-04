@@ -2,21 +2,42 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-04T04:22:50.560094Z",
+  "updatedAt": "2026-12-04T14:54:45.562829Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo#0",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T23:02:31Z"
+      "id": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo#0",
+      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+      "description": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T13:27:11Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#0",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T14:36:12Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro#0",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T04:38:48Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o#0",
-      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-      "description": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "description": "There has been a backlash against extending the TV licence to cover streaming services.",
       "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T03:39:36Z"
+      "publishedAt": "2026-12-04T12:00:42Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3702117kdj5o#0",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "description": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T04:22:31Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo#0",
@@ -26,25 +47,46 @@
       "publishedAt": "2026-12-04T01:41:18Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o#1",
       "title": "Number of billionaires hits record high, banking giant says",
       "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
       "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-04T01:51:56Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o#0",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T18:53:03Z"
+      "id": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo#1",
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "description": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+      "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T09:59:28Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo#1",
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "description": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T09:35:40Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o#1",
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "description": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T13:37:02Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o#1",
       "title": "New York City to ban fast e-bikes after fatal crashes",
       "description": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
       "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-04T00:19:25Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o#1",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T18:53:03Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o#1",
@@ -72,7 +114,7 @@
       "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
       "description": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
       "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T00:22:08Z"
+      "publishedAt": "2026-12-04T05:10:30Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no#1",
@@ -101,48 +143,6 @@
       "description": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
       "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T18:50:25Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero#1",
-      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-      "description": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-      "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T14:52:17Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o#1",
-      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-      "description": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T10:41:17Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo#1",
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "description": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-      "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T15:17:53Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo#1",
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "description": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
-      "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T14:20:47Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o#1",
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "description": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-      "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T09:28:18Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro#1",
-      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-      "description": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T12:44:57Z"
     }
   ]
 }
