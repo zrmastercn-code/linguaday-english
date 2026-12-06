@@ -2,52 +2,122 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-06T07:39:12.192068Z",
+  "updatedAt": "2026-12-06T17:55:24.670093Z",
   "items": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo#0",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T10:51:18Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o#0",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "description": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T16:08:49Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o#0",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T16:45:33Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo#0",
-      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
-      "description": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "description": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
       "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T07:26:23Z"
+      "publishedAt": "2026-12-06T12:17:02Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo#0",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T21:48:29Z"
+      "id": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo#0",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T16:45:42Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo#0",
+      "id": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo#0",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "description": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T17:18:09Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o#0",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "description": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T08:58:29Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o#1",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "description": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T17:18:08Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o#1",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T14:08:35Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno#1",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T12:09:52Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo#1",
       "title": "Surfer dies in shark attack in eastern Australia",
-      "description": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "description": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
       "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T03:04:45Z"
+      "publishedAt": "2026-12-06T13:24:41Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#1",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-06T03:21:21Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o#0",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T10:04:08Z"
+      "id": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o#1",
+      "title": "British runner 'stable' after Colombia crash",
+      "description": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+      "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T10:48:06Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o#0",
+      "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o#1",
       "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-05T20:46:13Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo#1",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T21:48:29Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o#1",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T10:04:08Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o#1",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
@@ -73,76 +143,6 @@
       "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
       "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-05T20:16:36Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o#1",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T06:05:38Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm894q94xy08o#1",
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T15:55:50Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o#1",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T03:48:08Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo#2",
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "description": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T02:39:16Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o#2",
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "description": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T22:59:01Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o#2",
-      "title": "Meet the face behind a viral AI chatbot",
-      "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-      "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T06:56:25Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo#2",
-      "title": "What we know about deadly accident at Russian nuclear centre",
-      "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T14:19:25Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro#2",
-      "title": "Why are Cubans scavenging for goods on a beach?",
-      "description": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
-      "link": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T23:00:13Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crgqxlq810glo#3",
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-      "description": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T00:11:33Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crp3eze24w1po#3",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "description": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T08:54:40Z"
     }
   ]
 }
