@@ -2,21 +2,28 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-06T17:55:24.670093Z",
+  "updatedAt": "2026-12-07T00:17:34.773454Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo#0",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T10:51:18Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno#0",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T22:43:46Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo#0",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T13:04:25Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o#0",
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "description": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+      "description": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
       "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T16:08:49Z"
+      "publishedAt": "2026-12-06T18:02:44Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o#0",
@@ -42,16 +49,16 @@
     {
       "id": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo#0",
       "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "description": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "description": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
       "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-06T17:18:09Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o#0",
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "description": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T08:58:29Z"
+      "id": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo#1",
+      "title": "Gambian president wins third term in tight election",
+      "description": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T18:53:33Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o#1",
@@ -61,13 +68,6 @@
       "publishedAt": "2026-12-06T17:18:08Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o#1",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T14:08:35Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno#1",
       "title": "Chicago Med star Marlyne Barrett dies aged 48",
       "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
@@ -75,9 +75,16 @@
       "publishedAt": "2026-12-06T12:09:52Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o#1",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T14:08:35Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo#1",
       "title": "Surfer dies in shark attack in eastern Australia",
-      "description": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+      "description": "Police identified the surfer as 22-year-old Phillip Davies.",
       "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-06T13:24:41Z"
     },
@@ -89,11 +96,25 @@
       "publishedAt": "2026-12-06T03:21:21Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo#1",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T10:51:18Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o#1",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "description": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T08:58:29Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o#1",
-      "title": "British runner 'stable' after Colombia crash",
-      "description": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "description": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
       "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T10:48:06Z"
+      "publishedAt": "2026-12-06T19:42:03Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o#1",
@@ -122,27 +143,6 @@
       "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-05T19:04:15Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o#1",
-      "title": "Hezbollah says it is launching political campaign to defend its existence",
-      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T18:55:01Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c67423j09vwzo#1",
-      "title": "Trump renames California forest after film star John Wayne",
-      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T16:59:38Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko#1",
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T20:16:36Z"
     }
   ]
 }
