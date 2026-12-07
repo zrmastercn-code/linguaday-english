@@ -2,56 +2,119 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-07T00:17:34.773454Z",
+  "updatedAt": "2026-12-07T13:34:38.815332Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno#0",
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T22:43:46Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o#0",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "description": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T12:48:42Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo#0",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T13:04:25Z"
+      "id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo#0",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "description": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T10:49:32Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o#0",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "description": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T18:02:44Z"
+      "id": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#0",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "description": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T10:47:52Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo#0",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T11:28:46Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o#0",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "description": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T13:04:24Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o#0",
+      "title": "One of last WW2 Navajo Code Talkers dies",
+      "description": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T11:16:10Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o#1",
       "title": "New Yorkers march to honour immigrant chef killed in subway attack",
       "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
       "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T16:45:33Z"
+      "publishedAt": "2026-12-07T09:27:38Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo#0",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "description": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T12:17:02Z"
+      "id": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo#1",
+      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+      "description": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T11:52:38Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo#0",
+      "id": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo#1",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "description": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
+      "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T11:52:50Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o#1",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "description": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T11:56:44Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go#1",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "description": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T08:37:10Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo#1",
       "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
       "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
       "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-06T16:45:42Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo#0",
+      "id": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o#1",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "description": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T11:11:22Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo#1",
       "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
       "description": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
       "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-06T17:18:09Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o#1",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "description": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T18:02:44Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crly59jz31y0o#1",
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "description": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "link": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T07:11:13Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo#1",
@@ -68,20 +131,6 @@
       "publishedAt": "2026-12-06T17:18:08Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno#1",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T12:09:52Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o#1",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T14:08:35Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo#1",
       "title": "Surfer dies in shark attack in eastern Australia",
       "description": "Police identified the surfer as 22-year-old Phillip Davies.",
@@ -89,60 +138,11 @@
       "publishedAt": "2026-12-06T13:24:41Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#1",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T03:21:21Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo#1",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T10:51:18Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o#1",
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "description": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T08:58:29Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o#1",
-      "title": "Runner hurt in Colombia crash improving, say team",
-      "description": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
-      "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T19:42:03Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o#1",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T20:46:13Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo#1",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T21:48:29Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o#1",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T10:04:08Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o#1",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T19:04:15Z"
+      "id": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o#1",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T14:08:35Z"
     }
   ]
 }
