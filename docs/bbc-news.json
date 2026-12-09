@@ -2,7 +2,7 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-08T18:34:13.666323Z",
+  "updatedAt": "2026-12-09T05:50:28.364688Z",
   "items": [
     {
       "id": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o#0",
@@ -20,17 +20,17 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo#0",
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T17:54:28Z"
+      "publishedAt": "2026-12-08T18:58:15Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo#0",
       "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "description": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
       "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T18:23:44Z"
+      "publishedAt": "2026-12-08T19:15:56Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po#0",
@@ -51,7 +51,7 @@
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
       "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T15:59:24Z"
+      "publishedAt": "2026-12-09T02:54:35Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko#1",
