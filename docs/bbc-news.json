@@ -2,52 +2,115 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-09T05:50:28.364688Z",
+  "updatedAt": "2026-12-09T21:08:13.681152Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o#0",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T17:47:05Z"
+      "id": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo#0",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T18:53:01Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o#0",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T16:56:50Z"
+      "id": "https://www.bbc.co.uk/news/articles/c68943jnvq82o#0",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T19:25:51Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo#0",
+      "id": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o#0",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T12:49:43Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o#0",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "description": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T19:29:10Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#0",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "description": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T15:45:58Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr8943k4890lo#0",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "description": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+      "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T16:15:16Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o#1",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T13:08:04Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo#1",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T10:33:42Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#1",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "description": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T11:01:36Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo#1",
       "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T18:58:15Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo#0",
+      "id": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o#1",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "description": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T14:14:29Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo#1",
       "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
       "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
       "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T19:15:56Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po#0",
+      "id": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o#1",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T17:47:05Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po#1",
       "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
       "description": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
       "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T17:18:43Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cr930x87qz7go#0",
+      "id": "https://www.bbc.co.uk/news/articles/cr930x87qz7go#1",
       "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
       "description": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
       "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T15:16:32Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo#0",
+      "id": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo#1",
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
       "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
@@ -80,69 +143,6 @@
       "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
       "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T12:18:11Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq782zn2p104o#1",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T21:42:06Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo#1",
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "description": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T08:09:19Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo#1",
-      "title": "Indigenous deaths in custody jump to record level in Australia",
-      "description": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
-      "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T02:28:45Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko#1",
-      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-      "description": "The court found the Kenyan government in breach of public participation and data protection rules.",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T09:21:13Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo#1",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "description": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T11:35:44Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o#1",
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "description": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T17:08:23Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o#1",
-      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-      "description": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-      "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T12:34:08Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#1",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T10:17:17Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o#1",
-      "title": "Snubs and surprises from this year's Golden Globe nominations",
-      "description": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
-      "link": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T21:19:41Z"
     }
   ]
 }
