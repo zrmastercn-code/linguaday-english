@@ -2,56 +2,63 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-11T05:54:14.350226Z",
+  "updatedAt": "2026-12-11T23:36:00.830517Z",
   "items": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do#0",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T22:21:56Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go#0",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T22:08:16Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#0",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T20:56:01Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#0",
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-      "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
       "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T04:22:31Z"
+      "publishedAt": "2026-12-11T11:40:39Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po#0",
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T00:12:22Z"
+      "id": "https://www.bbc.co.uk/news/articles/cm894225d17zo#0",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T18:56:18Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o#0",
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "description": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T03:11:04Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T17:03:26Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#0",
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "description": "It comes as advances made by AI are triggering increased concerns about the technology.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T04:44:15Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#0",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "description": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T15:11:21Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#0",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "description": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T21:05:53Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#0",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T15:21:37Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#1",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "description": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T19:28:58Z"
+      "id": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#1",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "description": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T12:32:25Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o#1",
@@ -61,11 +68,18 @@
       "publishedAt": "2026-12-11T00:42:04Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o#1",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "description": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T19:23:11Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o#1",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "description": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T18:01:01Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "description": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T21:05:53Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go#1",
@@ -75,74 +89,60 @@
       "publishedAt": "2026-12-10T23:43:05Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o#1",
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "description": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T18:01:01Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo#1",
+      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+      "description": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T22:23:13Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1",
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T04:17:38Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#1",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T11:15:53Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro#1",
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "description": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T17:31:39Z"
+      "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko#2",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "description": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T16:43:48Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo#1",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "description": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T11:20:41Z"
+      "id": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o#2",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "description": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T09:45:23Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo#1",
-      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-      "description": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T13:44:50Z"
+      "id": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo#2",
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "description": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T08:58:59Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o#1",
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "description": "The airport is now warning passengers to be on alert for scam calls or emails.",
-      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T11:25:53Z"
+      "id": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo#2",
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "description": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+      "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T22:12:55Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#1",
-      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-      "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T23:05:22Z"
+      "id": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo#2",
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "description": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T00:57:03Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o#1",
-      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-      "description": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
-      "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T11:18:16Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o#1",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "description": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T16:09:02Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go#1",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T10:10:25Z"
+      "id": "https://www.bbc.co.uk/news/videos/c61k9yw283veo#2",
+      "title": "President Trump is now an FBI Special Agent. What does that mean?",
+      "description": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+      "link": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T18:59:39Z"
     }
   ]
 }
