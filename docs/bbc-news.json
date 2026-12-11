@@ -2,147 +2,147 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-10T09:42:23.348552Z",
+  "updatedAt": "2026-12-11T05:54:14.350226Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo#0",
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "description": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T05:49:20Z"
+      "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#0",
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T04:22:31Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po#0",
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T00:27:23Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po#0",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T00:12:22Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go#0",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T03:59:52Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o#0",
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "description": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T03:11:04Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go#0",
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "description": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T07:27:46Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#0",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "description": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T04:44:15Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#0",
-      "title": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
+      "id": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#0",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "description": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T21:05:53Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#0",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T15:21:37Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#1",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "description": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T19:28:58Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o#1",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T00:42:04Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o#1",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "description": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T19:23:11Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go#1",
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "description": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+      "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T23:43:05Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o#1",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "description": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T18:01:01Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T04:17:38Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro#1",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "description": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T17:31:39Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo#1",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "description": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T11:20:41Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo#1",
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "description": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T13:44:50Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o#1",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "description": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T11:25:53Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#1",
+      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
       "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
       "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-09T23:05:22Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c68943jnvq82o#0",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T19:25:51Z"
+      "id": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o#1",
+      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "description": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+      "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T11:18:16Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo#0",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T21:02:37Z"
+      "id": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o#1",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "description": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T16:09:02Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo#1",
-      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
-      "description": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-      "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T06:07:39Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o#1",
-      "title": "Indian state races to fight spread of deadly Nipah virus",
-      "description": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T07:08:53Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c6x201w832edo#1",
-      "title": "Has Australia's under-16s social media ban worked, one year on?",
-      "description": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
-      "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T23:09:13Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o#1",
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T13:08:04Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo#1",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T10:33:42Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#1",
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-      "description": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T03:04:24Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo#1",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T18:58:15Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o#1",
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "description": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T14:14:29Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo#1",
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T19:15:56Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o#1",
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T12:49:43Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cr8943k4890lo#1",
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "description": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
-      "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T16:15:16Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#1",
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "description": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T15:45:58Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o#1",
-      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-      "description": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T19:29:10Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go#1",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T10:10:25Z"
     }
   ]
 }
