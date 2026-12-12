@@ -2,52 +2,87 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-11T23:36:00.830517Z",
+  "updatedAt": "2026-12-12T14:50:59.948338Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do#0",
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T22:21:56Z"
+      "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o#0",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "description": "A number of people are dead and hundreds injured, local officials say.",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T11:33:13Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go#0",
+      "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro#0",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T14:21:38Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo#0",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T12:44:39Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o#0",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T11:14:55Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#0",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T13:56:31Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o#0",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T07:42:08Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go#1",
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
       "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T22:08:16Z"
+      "publishedAt": "2026-12-12T06:02:14Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#0",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T20:56:01Z"
+      "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o#1",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T03:54:14Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#0",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T11:40:39Z"
+      "id": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o#1",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "description": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T19:32:10Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm894225d17zo#0",
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T18:56:18Z"
+      "id": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o#1",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "description": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T17:48:41Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1",
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
       "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-11T17:03:26Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#0",
+      "id": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#1",
       "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
       "description": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
       "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
@@ -75,6 +110,20 @@
       "publishedAt": "2026-12-10T18:01:01Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#1",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T20:56:01Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#1",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T11:40:39Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1",
       "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
       "description": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
@@ -94,55 +143,6 @@
       "description": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
       "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-10T22:23:13Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#1",
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T11:15:53Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko#2",
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "description": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T16:43:48Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o#2",
-      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-      "description": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
-      "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T09:45:23Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo#2",
-      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-      "description": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
-      "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T08:58:59Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo#2",
-      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-      "description": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-      "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T22:12:55Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo#2",
-      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-      "description": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-      "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T00:57:03Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c61k9yw283veo#2",
-      "title": "President Trump is now an FBI Special Agent. What does that mean?",
-      "description": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
-      "link": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T18:59:39Z"
     }
   ]
 }
