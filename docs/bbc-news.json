@@ -2,56 +2,91 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-13T05:58:09.190153Z",
+  "updatedAt": "2026-12-13T21:43:36.641764Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#0",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T02:09:38Z"
+      "id": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#0",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T20:59:41Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o#0",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "description": "A number of people are dead and hundreds injured, local officials say.",
-      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T11:33:13Z"
+      "id": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o#0",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "description": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T10:38:08Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o#0",
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T19:36:43Z"
+      "id": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno#0",
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T19:02:42Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#0",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "description": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T11:33:40Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o#0",
+      "title": "TV actor Lee Majors dies aged 87",
+      "description": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T16:43:12Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo#0",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "description": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T03:36:30Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o#0",
       "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
       "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
       "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T00:13:23Z"
+      "publishedAt": "2026-12-13T19:22:18Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o#0",
+      "id": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo#1",
+      "title": "Journey drummer Deen Castronovo dies aged 62",
+      "description": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T20:10:42Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o#1",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "description": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+      "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T04:13:21Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o#1",
       "title": "500 applications and no luck: A top student's battle to find a job in China",
       "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
       "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-12T22:59:55Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#0",
+      "id": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o#1",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T02:25:54Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#1",
       "title": "Belgium's prime minister resigns after failed budget negotiations",
       "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
       "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-12T19:03:04Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo#0",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T12:44:39Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#1",
@@ -59,6 +94,13 @@
       "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
       "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-12T13:56:31Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo#1",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T12:44:39Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro#1",
@@ -75,74 +117,32 @@
       "publishedAt": "2026-12-12T07:42:08Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o#1",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T11:14:55Z"
+      "id": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo#2",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "description": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+      "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T00:02:27Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go#1",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T06:02:14Z"
+      "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o#2",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "description": "A number of people are dead and hundreds injured, local officials say.",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T11:33:13Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o#1",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "description": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T18:35:31Z"
+      "id": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo#2",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "description": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T23:09:01Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o#1",
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "description": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T19:32:10Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o#1",
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "description": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-      "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T17:48:41Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#1",
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T17:03:26Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#1",
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "description": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T15:11:21Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#1",
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "description": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T12:32:25Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o#1",
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T00:42:04Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo#2",
-      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-      "description": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
-      "link": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T17:59:21Z"
+      "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko#2",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "description": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T16:43:48Z"
     }
   ]
 }
