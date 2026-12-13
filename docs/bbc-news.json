@@ -2,8 +2,15 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-12T14:50:59.948338Z",
+  "updatedAt": "2026-12-13T05:58:09.190153Z",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#0",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T02:09:38Z"
+    },
     {
       "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o#0",
       "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -12,11 +19,32 @@
       "publishedAt": "2026-12-12T11:33:13Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro#0",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T14:21:38Z"
+      "id": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o#0",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T19:36:43Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o#0",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T00:13:23Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o#0",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T22:59:55Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#0",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T19:03:04Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo#0",
@@ -26,25 +54,32 @@
       "publishedAt": "2026-12-12T12:44:39Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o#0",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T11:14:55Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#0",
+      "id": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#1",
       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
       "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
       "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-12T13:56:31Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro#1",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T14:21:38Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o#1",
       "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
       "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
       "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-12T07:42:08Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o#1",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T11:14:55Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go#1",
@@ -56,9 +91,9 @@
     {
       "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o#1",
       "title": "Senate passes funding bill to avert US government shutdown",
-      "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "description": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
       "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T03:54:14Z"
+      "publishedAt": "2026-12-12T18:35:31Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o#1",
@@ -103,46 +138,11 @@
       "publishedAt": "2026-12-11T00:42:04Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o#1",
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "description": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T18:01:01Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#1",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T20:56:01Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#1",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T11:40:39Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "description": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T21:05:53Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go#1",
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "description": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-      "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T23:43:05Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo#1",
-      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
-      "description": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T22:23:13Z"
+      "id": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo#2",
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "description": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+      "link": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T17:59:21Z"
     }
   ]
 }
