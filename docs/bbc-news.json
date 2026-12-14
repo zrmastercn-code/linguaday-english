@@ -2,56 +2,98 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-13T21:43:36.641764Z",
+  "updatedAt": "2026-12-14T14:14:30.354327Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#0",
+      "id": "https://www.bbc.co.uk/news/articles/c6p9d30727jro#0",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T09:43:56Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#0",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "description": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T14:14:09Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#0",
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
+      "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T09:15:49Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo#0",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "description": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T06:57:45Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#0",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "description": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T14:11:36Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#0",
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "description": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T12:38:03Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo#1",
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "description": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T12:36:25Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c820q7g14q55o#1",
+      "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+      "description": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+      "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T10:55:44Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#1",
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "description": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T05:17:58Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o#1",
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "description": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T07:54:07Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#1",
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
       "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-13T20:59:41Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o#0",
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "description": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T10:38:08Z"
+      "id": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do#1",
+      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "description": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+      "link": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T05:18:43Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno#0",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T19:02:42Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#0",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "description": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T11:33:40Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o#0",
-      "title": "TV actor Lee Majors dies aged 87",
-      "description": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T16:43:12Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo#0",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "description": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T03:36:30Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o#0",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T19:22:18Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro#1",
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "description": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T18:45:13Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo#1",
@@ -61,60 +103,25 @@
       "publishedAt": "2026-12-13T20:10:42Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o#1",
-      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "description": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-      "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T04:13:21Z"
+      "id": "https://www.bbc.co.uk/news/videos/c98r7638km4eo#2",
+      "title": "Scores killed as earthquake strikes mountainous Chinese region",
+      "description": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+      "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T09:19:52Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o#1",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T22:59:55Z"
+      "id": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o#2",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "description": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T10:38:08Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o#1",
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T02:25:54Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#1",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T19:03:04Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#1",
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T13:56:31Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo#1",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T12:44:39Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro#1",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T14:21:38Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o#1",
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T07:42:08Z"
+      "id": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo#2",
+      "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
+      "description": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+      "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T01:45:17Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo#2",
@@ -124,25 +131,18 @@
       "publishedAt": "2026-12-13T00:02:27Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o#2",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "description": "A number of people are dead and hundreds injured, local officials say.",
-      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T11:33:13Z"
+      "id": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno#3",
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T19:02:42Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo#2",
-      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-      "description": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
-      "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T23:09:01Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko#2",
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "description": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T16:43:48Z"
+      "id": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o#3",
+      "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+      "description": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T11:12:55Z"
     }
   ]
 }
