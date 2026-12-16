@@ -2,56 +2,119 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-15T12:01:15.817851Z",
+  "updatedAt": "2026-12-16T05:58:09.129701Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#0",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "description": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T10:24:52Z"
+      "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po#0",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "description": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T05:53:15Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o#0",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T08:47:52Z"
+      "id": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#0",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T01:44:27Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o#0",
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T04:05:57Z"
+      "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo#0",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T21:32:38Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o#0",
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "description": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-      "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T07:53:41Z"
+      "id": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo#0",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T18:02:43Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo#0",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "description": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T11:21:45Z"
+      "id": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go#0",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T17:02:38Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo#0",
+      "id": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo#0",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T19:32:53Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko#1",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T18:22:58Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo#1",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T14:46:47Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#1",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "description": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T11:00:17Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go#1",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T16:49:01Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko#1",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "description": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T16:49:17Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo#1",
       "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
       "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
       "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-15T11:32:52Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "description": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T11:00:17Z"
+      "id": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o#1",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "description": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T12:51:18Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo#1",
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "description": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+      "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T17:32:27Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo#1",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "description": "Global standards on aircraft accident investigations require countries to make reports public.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T11:29:12Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo#1",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "description": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T11:21:45Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo#1",
@@ -59,13 +122,6 @@
       "description": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
       "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-15T11:08:09Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o#1",
-      "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-      "description": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T11:43:25Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#1",
@@ -82,67 +138,11 @@
       "publishedAt": "2026-12-15T11:19:06Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo#1",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "description": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T23:27:58Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo#1",
-      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-      "description": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-      "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T02:18:29Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o#1",
-      "title": "Judge throws out classified leak case against former FBI boss James Comey",
-      "description": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
-      "link": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T02:06:56Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o#1",
-      "title": "First major redesign of euro banknotes revealed",
-      "description": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-      "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T02:21:05Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cq62pyee722ko#2",
-      "title": "Massive search operation after mine explosion in West Bengal",
-      "description": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-      "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T11:15:07Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c9143dddyrlno#2",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T21:38:18Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo#2",
-      "title": "'Some of them I do not like': Trump on G20 leaders",
-      "description": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T07:42:28Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o#2",
-      "title": "Satellite images reveal scale of Serbia blast damage",
-      "description": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-      "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T18:07:22Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo#2",
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "description": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-      "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T04:14:31Z"
+      "id": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo#2",
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T17:42:03Z"
     }
   ]
 }
