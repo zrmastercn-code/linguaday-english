@@ -2,14 +2,28 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-18T09:40:58.346156Z",
+  "updatedAt": "2026-12-18T17:43:46.699252Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo#0",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T05:44:39Z"
+      "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T15:16:26Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#0",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T12:49:23Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm7022219kl4o#0",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T15:51:58Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno#0",
@@ -19,27 +33,6 @@
       "publishedAt": "2026-12-18T08:22:27Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "description": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T09:30:56Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po#0",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "description": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T03:13:59Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o#0",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T00:32:48Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo#0",
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
@@ -47,32 +40,25 @@
       "publishedAt": "2026-12-18T07:48:21Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq8e00j065nro#0",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T07:06:04Z"
+      "id": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#0",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "description": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T16:24:32Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo#1",
-      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-      "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-      "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T07:05:36Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno#1",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "description": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T14:43:54Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go#1",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T02:02:10Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo#1",
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T22:13:02Z"
+      "id": "https://www.bbc.co.uk/news/articles/ck053336011zo#1",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "description": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T12:34:50Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o#1",
@@ -82,11 +68,18 @@
       "publishedAt": "2026-12-18T01:30:09Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo#1",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T08:12:12Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo#1",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T07:05:36Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cx053352qemdo#1",
+      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
+      "description": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
+      "link": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T15:46:31Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/cv0l33067j22o#2",
@@ -94,6 +87,13 @@
       "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
       "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T07:52:54Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o#2",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T14:21:37Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/c6zxvv75501po#2",
@@ -117,18 +117,18 @@
       "publishedAt": "2026-12-16T21:30:21Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o#2",
-      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-      "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-      "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T21:19:43Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o#3",
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
       "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
       "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T02:38:57Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o#3",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T16:25:48Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cjdx13drg319o#3",
