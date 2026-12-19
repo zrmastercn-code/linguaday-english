@@ -2,28 +2,28 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-19T12:16:35.278954Z",
+  "updatedAt": "2026-12-19T17:11:23.896345Z",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#0",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T16:20:25Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#0",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T15:59:59Z"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#0",
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T23:54:54Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T11:55:10Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#0",
-      "title": "US says thousands of Somali refugees could be deported",
-      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T07:27:23Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0",
@@ -33,21 +33,28 @@
       "publishedAt": "2026-12-19T05:13:33Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#0",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:33:50Z"
+      "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#0",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T13:01:23Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:12:39Z"
+      "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#0",
+      "title": "US says thousands of Somali refugees could be deported",
+      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T07:27:23Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#0",
+      "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T12:37:58Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#1",
       "title": "Fiji extends state of disaster as El Niño fuels severe drought",
       "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
       "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
@@ -61,6 +68,13 @@
       "publishedAt": "2026-12-18T19:55:02Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#1",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T00:12:39Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#1",
       "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
@@ -68,11 +82,25 @@
       "publishedAt": "2026-12-19T03:33:24Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/credq33yx69vo#1",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T01:13:58Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c804w4evprzko#1",
       "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
       "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
       "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T03:10:23Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#1",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T00:33:50Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#1",
@@ -115,34 +143,6 @@
       "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
       "link": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T22:41:04Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqe877nn938no#2",
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T01:51:07Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo#3",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-      "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T01:58:10Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o#3",
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-      "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T23:01:59Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cme36n37y96yo#3",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:28:59Z"
     }
   ]
 }
