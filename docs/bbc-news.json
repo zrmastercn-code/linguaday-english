@@ -2,7 +2,7 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-19T05:17:37.809100Z",
+  "updatedAt": "2026-12-19T12:16:35.278954Z",
   "items": [
     {
       "id": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#0",
@@ -12,11 +12,18 @@
       "publishedAt": "2026-12-18T23:54:54Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:12:39Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T11:55:10Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#0",
+      "title": "US says thousands of Somali refugees could be deported",
+      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T07:27:23Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0",
@@ -26,20 +33,6 @@
       "publishedAt": "2026-12-19T05:13:33Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#0",
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T03:33:24Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#0",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T19:55:02Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#0",
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
@@ -47,11 +40,32 @@
       "publishedAt": "2026-12-19T00:33:50Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo#0",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T21:18:24Z"
+      "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T00:12:39Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#0",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T04:47:47Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#1",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T19:55:02Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#1",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T03:33:24Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c804w4evprzko#1",
@@ -61,13 +75,6 @@
       "publishedAt": "2026-12-19T03:10:23Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#1",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T04:47:47Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#1",
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
       "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
@@ -75,18 +82,11 @@
       "publishedAt": "2026-12-18T19:57:35Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#1",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T12:49:23Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm7022219kl4o#1",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T15:51:58Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo#1",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T21:18:24Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o#2",
