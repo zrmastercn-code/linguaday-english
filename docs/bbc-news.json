@@ -2,14 +2,21 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-19T17:11:23.896345Z",
+  "updatedAt": "2026-12-19T21:23:11.736267Z",
   "items": [
     {
       "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#0",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T16:20:25Z"
+      "publishedAt": "2026-12-19T17:22:40Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#0",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T19:12:38Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#0",
@@ -19,25 +26,11 @@
       "publishedAt": "2026-12-19T15:59:59Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#0",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T23:54:54Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T05:13:33Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#0",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T13:01:23Z"
+      "id": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo#0",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T19:07:20Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#0",
@@ -47,6 +40,13 @@
       "publishedAt": "2026-12-19T07:27:23Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#0",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T04:47:47Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
       "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
@@ -54,18 +54,25 @@
       "publishedAt": "2026-12-19T12:37:58Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#1",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T04:47:47Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T20:38:17Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#1",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T19:55:02Z"
+      "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro#1",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T05:13:33Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#1",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T13:01:23Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#1",
@@ -75,46 +82,11 @@
       "publishedAt": "2026-12-19T00:12:39Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#1",
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T03:33:24Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/credq33yx69vo#1",
       "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
       "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T01:13:58Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c804w4evprzko#1",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T03:10:23Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#1",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:33:50Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#1",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T19:57:35Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo#1",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T21:18:24Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o#2",
@@ -143,6 +115,34 @@
       "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
       "link": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T22:41:04Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cqe877nn938no#2",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
+      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T01:51:07Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo#3",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T01:58:10Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o#3",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+      "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+      "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T23:01:59Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cme36n37y96yo#3",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T00:28:59Z"
     }
   ]
 }
