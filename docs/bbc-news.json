@@ -2,28 +2,42 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-21T10:41:17.900068Z",
+  "updatedAt": "2026-12-21T21:05:38.719258Z",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#0",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T18:35:49Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo#0",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T15:54:41Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#0",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T17:59:27Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#0",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T18:58:37Z"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
       "title": "Four Seasons singer Frankie Valli dies aged 92",
       "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
       "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T05:35:00Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T10:36:32Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo#0",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T09:41:29Z"
+      "publishedAt": "2026-12-21T13:26:08Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#0",
@@ -33,32 +47,81 @@
       "publishedAt": "2026-12-21T00:12:22Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo#0",
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T02:48:47Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o#0",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T16:47:35Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#0",
+      "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#1",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T14:53:39Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#1",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:08:30Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo#1",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T09:41:29Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmr44019er32o#1",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "description": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:01:36Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o#1",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "description": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T15:23:05Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o#1",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T12:47:35Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko#1",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "description": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T12:15:31Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo#1",
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "description": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T10:43:28Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo#1",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T19:12:03Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#1",
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T03:20:39Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw98859qnl0do#0",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T09:28:34Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo#1",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T02:09:25Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo#1",
@@ -75,74 +138,11 @@
       "publishedAt": "2026-12-21T05:06:46Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o#1",
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-      "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T04:56:57Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o#1",
-      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-      "description": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T05:29:11Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#1",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T07:25:04Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o#1",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T18:20:30Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo#1",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T20:05:13Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cke898jj03g8o#2",
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "description": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T06:24:40Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro#2",
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T16:23:27Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c6x292zylee7o#2",
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T00:16:54Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o#2",
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "description": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T00:16:22Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cv0l33067j22o#2",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-      "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T07:52:54Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw98859qnl0do#1",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T09:28:34Z"
     }
   ]
 }
