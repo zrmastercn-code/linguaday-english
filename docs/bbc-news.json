@@ -2,91 +2,119 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-21T00:24:39.116941Z",
+  "updatedAt": "2026-12-21T10:41:17.900068Z",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T05:35:00Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T10:36:32Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo#0",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T09:41:29Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#0",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T00:12:22Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo#0",
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
+      "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T02:48:47Z"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#0",
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T17:57:08Z"
+      "publishedAt": "2026-12-21T03:20:39Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo#0",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T22:19:15Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw98859qnl0do#0",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T09:28:34Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o#0",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T11:14:22Z"
+      "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo#1",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T02:09:25Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo#0",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T02:00:53Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo#1",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "description": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+      "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T06:10:07Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo#0",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T13:11:23Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o#1",
+      "title": "China detains 60 people in diseased pork scandal",
+      "description": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T05:06:46Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw144zz42exeo#0",
-      "title": "Jordan executes three men over deadly church shooting",
-      "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T11:32:25Z"
+      "id": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o#1",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T04:56:57Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ckddd77d0769o#0",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T09:37:08Z"
+      "id": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o#1",
+      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+      "description": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T05:29:11Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o#1",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T15:29:13Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#1",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T07:25:04Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o#1",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T05:26:43Z"
+      "id": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o#1",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T18:20:30Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#1",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T19:12:38Z"
+      "id": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo#1",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T20:05:13Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "description": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T17:12:28Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#1",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T17:22:40Z"
+      "id": "https://www.bbc.co.uk/news/videos/cke898jj03g8o#2",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "description": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T06:24:40Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro#2",
@@ -115,34 +143,6 @@
       "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
       "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T07:52:54Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o#2",
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-      "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T14:21:37Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T23:05:29Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o#3",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T01:15:27Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cjy5x549lenro#3",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T00:49:44Z"
     }
   ]
 }
