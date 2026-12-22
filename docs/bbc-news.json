@@ -2,14 +2,21 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-22T02:41:17.843576Z",
+  "updatedAt": "2026-12-22T10:19:26.779555Z",
   "items": [
     {
       "id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#0",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "description": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T01:35:15Z"
+      "publishedAt": "2026-12-22T06:54:51Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#0",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T06:00:17Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#0",
@@ -19,11 +26,11 @@
       "publishedAt": "2026-12-21T18:35:49Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#0",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T17:59:27Z"
+      "id": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#0",
+      "title": "India bans foreigners from joining anti-government protests",
+      "description": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T07:46:08Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#0",
@@ -33,32 +40,53 @@
       "publishedAt": "2026-12-21T22:44:35Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#0",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T18:58:37Z"
+      "id": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#0",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "description": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T09:11:43Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#0",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T00:12:22Z"
+      "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#0",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T17:59:27Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o#1",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "description": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T09:13:47Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po#1",
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "description": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T17:38:19Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o#1",
       "title": "Greenland's PM says plan made in case he was seized by US",
       "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
       "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T16:47:35Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1",
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T23:02:47Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo#1",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T02:55:57Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#1",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T18:58:37Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#1",
@@ -89,20 +117,6 @@
       "publishedAt": "2026-12-21T09:41:29Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmr44019er32o#1",
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "description": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-      "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T13:01:36Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o#1",
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "description": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T15:23:05Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o#1",
       "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
       "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
@@ -110,39 +124,25 @@
       "publishedAt": "2026-12-21T12:47:35Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko#1",
-      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-      "description": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T12:15:31Z"
+      "id": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo#2",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T22:13:31Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo#1",
-      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-      "description": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T10:43:28Z"
+      "id": "https://www.bbc.co.uk/news/videos/ckn887pp9090o#2",
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "description": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+      "link": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T12:31:25Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo#1",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T19:12:03Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#1",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T03:20:39Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo#1",
-      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-      "description": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-      "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T06:10:07Z"
+      "id": "https://www.bbc.co.uk/news/videos/cke898jj03g8o#2",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "description": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T06:24:40Z"
     }
   ]
 }
