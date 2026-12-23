@@ -2,28 +2,35 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-23T10:10:42.551262Z",
+  "updatedAt": "2026-12-23T19:01:23.968359Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#0",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T01:08:35Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#0",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T06:15:28Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo#0",
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "description": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T09:23:59Z"
+      "publishedAt": "2026-12-23T18:43:15Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o#0",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:02:19Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero#0",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:56:28Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo#0",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T12:36:17Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#0",
@@ -33,18 +40,39 @@
       "publishedAt": "2026-12-23T08:03:46Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo#0",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T00:36:26Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw200m0pekdro#0",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:54:36Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqm22902kn23o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#1",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T15:26:37Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqm22902kn23o#1",
       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
       "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T09:34:19Z"
+      "publishedAt": "2026-12-23T11:09:01Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#1",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T10:54:54Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c8755641ylxeo#1",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T10:18:51Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo#1",
@@ -55,7 +83,7 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo#1",
-      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
       "description": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
       "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-23T08:04:26Z"
@@ -73,13 +101,6 @@
       "description": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
       "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-23T00:23:56Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#1",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T12:57:35Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#1",
@@ -110,20 +131,6 @@
       "publishedAt": "2026-12-22T20:04:03Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o#1",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "description": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T17:11:51Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o#1",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "description": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T12:47:13Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#1",
       "title": "India bans foreigners from joining anti-government protests",
       "description": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
@@ -131,18 +138,11 @@
       "publishedAt": "2026-12-22T07:46:08Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "description": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T18:05:19Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#1",
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "description": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T09:11:43Z"
+      "id": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o#2",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T14:08:12Z"
     }
   ]
 }
