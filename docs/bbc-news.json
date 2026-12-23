@@ -2,14 +2,35 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-22T19:22:16.032606Z",
+  "updatedAt": "2026-12-23T01:25:34.324355Z",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#0",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T01:08:35Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T20:13:34Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#0",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T20:04:03Z"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0",
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
       "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T15:18:27Z"
+      "publishedAt": "2026-12-22T21:32:03Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#0",
@@ -19,13 +40,6 @@
       "publishedAt": "2026-12-22T17:58:06Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#0",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T12:57:35Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#0",
       "title": "China and EU criticise US move to restrict AI chip exports",
       "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
@@ -33,14 +47,21 @@
       "publishedAt": "2026-12-22T14:38:28Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T14:07:48Z"
+      "id": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#1",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T12:57:35Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#0",
+      "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o#1",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T22:17:03Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#1",
       "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
       "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
       "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
@@ -80,13 +101,6 @@
       "description": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
       "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T09:11:43Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#1",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T18:59:35Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#1",
@@ -129,20 +143,6 @@
       "description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
       "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T22:13:31Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/ckn887pp9090o#2",
-      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-      "description": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
-      "link": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T12:31:25Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cke898jj03g8o#2",
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "description": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T06:24:40Z"
     }
   ]
 }
