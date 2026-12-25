@@ -2,14 +2,14 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-25T01:22:15.132033Z",
+  "updatedAt": "2026-12-25T10:39:36.307775Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno#0",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T17:14:35Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T09:57:25Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno#0",
@@ -20,7 +20,7 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o#0",
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-25T01:21:15Z"
@@ -52,6 +52,13 @@
       "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
       "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T20:54:43Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#1",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T00:22:28Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o#1",
@@ -136,13 +143,6 @@
       "description": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
       "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T17:33:06Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o#2",
-      "title": "Why talk of US military action against Cuba is growing",
-      "description": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T19:30:36Z"
     }
   ]
 }
