@@ -2,12 +2,12 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-26T17:41:33.794057Z",
+  "updatedAt": "2026-12-26T21:54:19.762034Z",
   "items": [
     {
       "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T13:05:14Z"
     },
@@ -19,11 +19,32 @@
       "publishedAt": "2026-12-26T16:48:08Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#0",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T15:19:58Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T21:38:10Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo#0",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T19:03:59Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo#0",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T18:27:47Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o#0",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T20:45:16Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#0",
@@ -33,21 +54,28 @@
       "publishedAt": "2026-12-26T16:14:23Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo#0",
+      "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#1",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T15:19:58Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo#1",
       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
       "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
       "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T12:10:29Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#0",
+      "id": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#1",
       "title": "Japan's defence minister admits failures over soldier's death",
       "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T05:10:00Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo#0",
+      "id": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo#1",
       "title": "Love Is Blind South Africa fuels debate over paying bride prices",
       "description": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
       "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
@@ -115,34 +143,6 @@
       "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
       "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T23:14:26Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo#1",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T20:54:43Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o#1",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T16:40:54Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo#2",
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T03:50:18Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro#2",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "description": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T19:53:56Z"
     }
   ]
 }
