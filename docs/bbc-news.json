@@ -2,28 +2,35 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-27T05:50:47.135768Z",
+  "updatedAt": "2026-12-27T13:24:50.776335Z",
   "items": [
     {
       "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T05:17:18Z"
+      "publishedAt": "2026-12-27T12:53:59Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T00:40:13Z"
+      "publishedAt": "2026-12-27T09:13:58Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T13:05:14Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#0",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T08:33:11Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#0",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "description": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T12:01:12Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#0",
@@ -33,32 +40,18 @@
       "publishedAt": "2026-12-26T16:48:08Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo#0",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T19:03:59Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo#0",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:03:13Z"
+      "publishedAt": "2026-12-27T09:18:03Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0",
-      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-      "description": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T05:20:03Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#1",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:14:23Z"
+      "publishedAt": "2026-12-27T07:26:19Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o#1",
@@ -68,6 +61,20 @@
       "publishedAt": "2026-12-26T20:45:16Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo#1",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T19:03:59Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#1",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T16:14:23Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#1",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
@@ -75,11 +82,11 @@
       "publishedAt": "2026-12-26T15:19:58Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo#1",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T12:10:29Z"
+      "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#1",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T13:05:14Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#1",
@@ -87,6 +94,13 @@
       "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T05:10:00Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo#1",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T12:10:29Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo#1",
@@ -129,20 +143,6 @@
       "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-25T19:26:38Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo#1",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "description": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T17:42:42Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#1",
-      "title": "China warns of global economic chaos over US chip law",
-      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T14:01:20Z"
     }
   ]
 }
