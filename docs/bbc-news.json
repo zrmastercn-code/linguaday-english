@@ -2,8 +2,22 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-26T21:54:19.762034Z",
+  "updatedAt": "2026-12-27T05:50:47.135768Z",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T05:17:18Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T00:40:13Z"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0",
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -19,13 +33,6 @@
       "publishedAt": "2026-12-26T16:48:08Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T21:38:10Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo#0",
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
@@ -34,24 +41,31 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo#0",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T18:27:47Z"
+      "publishedAt": "2026-12-26T23:03:13Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o#0",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T20:45:16Z"
+      "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0",
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "description": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T05:20:03Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#0",
+      "id": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#1",
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T16:14:23Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o#1",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T20:45:16Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#1",
@@ -129,20 +143,6 @@
       "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-25T14:01:20Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo#1",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T16:09:00Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o#1",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T23:14:26Z"
     }
   ]
 }
