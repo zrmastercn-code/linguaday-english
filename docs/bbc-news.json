@@ -2,7 +2,7 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-27T19:50:06.592837Z",
+  "updatedAt": "2026-12-28T01:12:13.079113Z",
   "items": [
     {
       "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
@@ -10,6 +10,13 @@
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T17:51:10Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro#0",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T21:08:48Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#0",
@@ -30,21 +37,14 @@
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T18:18:37Z"
+      "publishedAt": "2026-12-27T22:37:54Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0",
       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T15:37:15Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T09:13:58Z"
+      "publishedAt": "2026-12-27T21:55:31Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro#0",
@@ -52,6 +52,13 @@
       "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T16:09:39Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#1",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T09:13:58Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#1",
@@ -101,13 +108,6 @@
       "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T15:19:58Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#1",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T13:05:14Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo#2",
