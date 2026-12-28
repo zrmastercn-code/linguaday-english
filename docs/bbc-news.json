@@ -2,7 +2,7 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-28T11:38:19.580053Z",
+  "updatedAt": "2026-12-28T22:31:53.162258Z",
   "items": [
     {
       "id": "https://www.bbc.co.uk/news/articles/cm755z9y31plo#0",
@@ -103,6 +103,27 @@
       "publishedAt": "2026-12-27T12:01:12Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o#2",
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "description": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T14:47:15Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/ckr553070prvo#2",
+      "title": "Why has the US launched an attack on Cuba?",
+      "description": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T14:19:07Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/c6evvem420gro#2",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "description": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T12:07:00Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo#2",
       "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
       "description": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
@@ -110,32 +131,11 @@
       "publishedAt": "2026-12-28T09:35:35Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo#2",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "description": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T19:07:14Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo#2",
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "description": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T16:40:24Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o#2",
-      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-      "description": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-      "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T07:58:57Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo#3",
       "title": "Why has the US struck Cuba and what do we know so far?",
       "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T10:28:26Z"
+      "publishedAt": "2026-12-28T20:28:25Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo#3",
