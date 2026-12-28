@@ -2,52 +2,87 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-28T01:12:13.079113Z",
+  "updatedAt": "2026-12-28T11:38:19.580053Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T17:51:10Z"
+      "id": "https://www.bbc.co.uk/news/articles/cm755z9y31plo#0",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T10:58:53Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo#0",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T08:29:23Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo#0",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T03:37:58Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cx2447z85m8do#0",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:05:52Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro#0",
       "title": "Serbia's student-led movement declares victory in presidential election",
       "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T21:08:48Z"
+      "publishedAt": "2026-12-28T03:10:33Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#0",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T08:33:11Z"
+      "id": "https://www.bbc.co.uk/news/articles/c3n0019vj08do#0",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T01:13:42Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko#0",
+      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#1",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T17:51:10Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go#1",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T07:15:27Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko#1",
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
       "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T13:34:38Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o#1",
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T22:37:54Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T21:55:31Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#1",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T08:33:11Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro#0",
+      "id": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro#1",
       "title": "Historic Paris BHV department store closes after 170 years",
       "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
@@ -68,46 +103,11 @@
       "publishedAt": "2026-12-27T12:01:12Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo#1",
-      "title": "Beirut flights to resume after street protests stopped air travel",
-      "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T09:18:03Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o#1",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T20:45:16Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo#1",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T19:03:59Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#1",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:48:08Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#1",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:14:23Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#1",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T15:19:58Z"
+      "id": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo#2",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "description": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T09:35:35Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo#2",
@@ -131,11 +131,11 @@
       "publishedAt": "2026-12-27T07:58:57Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go#2",
-      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-      "description": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
-      "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:06:43Z"
+      "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo#3",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T10:28:26Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo#3",
