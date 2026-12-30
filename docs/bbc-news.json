@@ -2,14 +2,21 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-29T23:42:01.037447Z",
+  "updatedAt": "2026-12-30T06:35:59.088318Z",
   "items": [
     {
       "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo#0",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "description": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T20:40:58Z"
+      "publishedAt": "2026-12-30T06:20:15Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo#0",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:33:11Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/crx22gw8891wo#0",
@@ -19,39 +26,74 @@
       "publishedAt": "2026-12-29T21:34:32Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo#0",
+      "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo#0",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T03:43:45Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cme33450xl04o#0",
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T05:07:00Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw300l7240gdo#0",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:03:49Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T02:28:36Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo#1",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T05:09:28Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o#1",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T02:07:07Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo#1",
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "description": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T05:02:01Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo#1",
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "description": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
       "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-29T01:41:10Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo#0",
+      "id": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo#1",
       "title": "One dead and five injured after California Sikh temple shooting",
       "description": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
       "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-29T14:27:41Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o#0",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T17:54:00Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o#1",
       "title": "Pope welcomes Chow Chow puppy Max to Vatican",
       "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
       "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-29T11:19:52Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T22:06:58Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo#1",
@@ -101,48 +143,6 @@
       "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
       "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-28T07:15:27Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko#1",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T13:34:38Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o#1",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T22:37:54Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#1",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T08:33:11Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo#1",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "description": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-      "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T19:00:14Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro#1",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T16:09:39Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo#2",
-      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-      "description": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-      "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T17:48:33Z"
     }
   ]
 }
