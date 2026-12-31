@@ -2,8 +2,15 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-30T23:39:25.783014Z",
+  "updatedAt": "2026-12-31T06:29:57.377981Z",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o#0",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T05:26:06Z"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo#0",
       "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
@@ -12,11 +19,11 @@
       "publishedAt": "2026-12-30T21:03:27Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko#0",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T16:12:12Z"
+      "id": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o#0",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T01:52:39Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no#0",
@@ -24,6 +31,13 @@
       "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T18:49:24Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o#0",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T04:03:45Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c68jj04n48meo#0",
@@ -40,25 +54,25 @@
       "publishedAt": "2026-12-30T18:02:06Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o#1",
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
       "description": "The latest attacks have drawn condemnation from countries around the world.",
       "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T15:35:16Z"
+      "publishedAt": "2026-12-31T01:16:09Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o#0",
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T19:17:46Z"
+      "id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko#1",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T16:12:12Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo#1",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "description": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "description": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T18:09:22Z"
+      "publishedAt": "2026-12-31T02:19:56Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo#1",
@@ -124,25 +138,11 @@
       "publishedAt": "2026-12-30T11:56:25Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo#1",
-      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-      "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T07:09:20Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro#2",
       "title": "Watch: On the ground in Cuba after US strikes",
       "description": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
       "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T19:59:03Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o#2",
-      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-      "description": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
-      "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T13:02:34Z"
     }
   ]
 }
