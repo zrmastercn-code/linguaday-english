@@ -2,14 +2,35 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-31T17:15:14.367717Z",
+  "updatedAt": "2026-12-31T23:38:59.388335Z",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T23:26:28Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo#0",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:09:02Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o#0",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:46:27Z"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#0",
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T13:29:33Z"
+      "publishedAt": "2026-12-31T17:53:40Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko#0",
@@ -20,34 +41,27 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo#0",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T14:55:56Z"
+      "publishedAt": "2026-12-31T20:15:31Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo#0",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T08:35:33Z"
+      "id": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go#1",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T17:09:13Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o#1",
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T07:20:23Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro#0",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T10:11:44Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o#1",
       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
       "description": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
       "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
@@ -59,6 +73,13 @@
       "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
       "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T10:52:37Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro#1",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T10:11:44Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o#1",
@@ -112,9 +133,9 @@
     {
       "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo#1",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "description": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T14:48:18Z"
+      "publishedAt": "2026-12-31T18:59:27Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo#1",
@@ -122,27 +143,6 @@
       "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
       "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T15:32:19Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro#1",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T08:25:19Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o#1",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "description": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T11:30:30Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmgee132pp40o#1",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "description": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-      "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T10:28:38Z"
     }
   ]
 }
