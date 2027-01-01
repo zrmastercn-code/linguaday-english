@@ -2,28 +2,35 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2027-01-01T17:29:06.834499Z",
+  "updatedAt": "2027-01-01T23:43:30.731435Z",
   "items": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o#0",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "description": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T10:41:37Z"
-    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#0",
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T13:10:09Z"
+      "publishedAt": "2027-01-01T17:37:50Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko#0",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T17:12:38Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo#0",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T18:18:02Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#0",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T16:22:45Z"
+      "publishedAt": "2027-01-01T22:20:53Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o#0",
@@ -33,6 +40,13 @@
       "publishedAt": "2027-01-01T15:21:46Z"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o#0",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T23:42:46Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo#0",
       "title": "In pictures: World rings in new year with spectacular celebrations",
       "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
@@ -40,14 +54,21 @@
       "publishedAt": "2027-01-01T11:47:07Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o#0",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T06:13:43Z"
+      "id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o#1",
+      "title": "Truck explosion in New York City injures eight people",
+      "description": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T20:38:39Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
+      "id": "https://www.bbc.co.uk/news/articles/cre339210x1ko#1",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "description": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T19:52:32Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#1",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -62,10 +83,10 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#1",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "description": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "description": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T16:37:30Z"
+      "publishedAt": "2027-01-01T21:48:47Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo#1",
@@ -122,27 +143,6 @@
       "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T01:52:39Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo#1",
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "description": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-      "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T06:48:52Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko#1",
-      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "description": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T10:26:02Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c68jj04n48meo#1",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T16:27:31Z"
     }
   ]
 }
