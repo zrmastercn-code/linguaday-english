@@ -2,14 +2,49 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2027-01-01T06:59:38.971854Z",
+  "updatedAt": "2027-01-01T17:29:06.834499Z",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw0778394981o#0",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T01:43:18Z"
+      "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o#0",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "description": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T10:41:37Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#0",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T13:10:09Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#0",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T16:22:45Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o#0",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T15:21:46Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo#0",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T11:47:07Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o#0",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T06:13:43Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
@@ -19,32 +54,18 @@
       "publishedAt": "2027-01-01T04:10:27Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo#0",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T21:09:02Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o#0",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T21:46:27Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#0",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T02:52:11Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#0",
+      "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#1",
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
       "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
       "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T01:08:55Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#1",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "description": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T16:37:30Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo#1",
@@ -122,27 +143,6 @@
       "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
       "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T16:27:31Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo#1",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T18:02:06Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o#1",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "description": "The latest attacks have drawn condemnation from countries around the world.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T01:16:09Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko#1",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T16:12:12Z"
     }
   ]
 }
