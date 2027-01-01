@@ -2,14 +2,21 @@
   "source": "BBC News",
   "sourceUrl": "https://www.bbc.com/news",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "updatedAt": "2026-12-31T23:38:59.388335Z",
+  "updatedAt": "2027-01-01T06:59:38.971854Z",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw0778394981o#0",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T01:43:18Z"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T23:26:28Z"
+      "publishedAt": "2027-01-01T04:10:27Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo#0",
@@ -26,25 +33,32 @@
       "publishedAt": "2026-12-31T21:46:27Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#0",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T17:53:40Z"
+      "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#0",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T02:52:11Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko#0",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T12:33:17Z"
+      "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#0",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T01:08:55Z"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo#0",
+      "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo#1",
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T20:15:31Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko#1",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T12:33:17Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go#1",
@@ -129,20 +143,6 @@
       "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
       "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T16:12:12Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo#1",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T18:59:27Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo#1",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T15:32:19Z"
     }
   ]
 }
